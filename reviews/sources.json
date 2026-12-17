@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-17",
+  "method": "Official source and selected artifact-card inspection; no independent execution",
+  "projects": [
+    {
+      "project": "MuJoCo Playground",
+      "category": "System identification and paired workflows",
+      "repository": "https://github.com/google-deepmind/mujoco_playground",
+      "sourceRevision": "ed49b250021e827ef1bb296e66df6b1e80b2794f",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/google-deepmind/mujoco_playground/blob/ed49b250021e827ef1bb296e66df6b1e80b2794f/README.md",
+          "sha256": "dd702c6a48878fb8a9418eccce5c0429cd279fce511432f4f3edee2c182ef114"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/google-deepmind/mujoco_playground/blob/ed49b250021e827ef1bb296e66df6b1e80b2794f/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "mujoco_playground/docs/sysid.rst",
+          "url": "https://github.com/google-deepmind/mujoco_playground/blob/ed49b250021e827ef1bb296e66df6b1e80b2794f/mujoco_playground/docs/sysid.rst",
+          "sha256": "2b697ea130f35bf4719b60c0610416ba6cad769a805a64a4cc6ed6cda977ece7"
+        },
+        {
+          "path": "mujoco_playground/docs/sim2real.rst",
+          "url": "https://github.com/google-deepmind/mujoco_playground/blob/ed49b250021e827ef1bb296e66df6b1e80b2794f/mujoco_playground/docs/sim2real.rst",
+          "sha256": "50cb42d495b7f27ecb7933a492e293a1a4aaa7730b1de3c507e482bd39807591"
+        }
+      ]
+    },
+    {
+      "project": "MuJoCo system identification",
+      "category": "System identification and paired workflows",
+      "repository": "https://github.com/google-deepmind/mujoco",
+      "sourceRevision": "a70895902daf237c6bb97192674d4b447a0beb3d",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/google-deepmind/mujoco/blob/a70895902daf237c6bb97192674d4b447a0beb3d/README.md",
+          "sha256": "245a905f97b7260d2dc4688e683cf1200d2c22ffe9ceddb883180a1db408d78d"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/google-deepmind/mujoco/blob/a70895902daf237c6bb97192674d4b447a0beb3d/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "python/mujoco/sysid/README.md",
+          "url": "https://github.com/google-deepmind/mujoco/blob/a70895902daf237c6bb97192674d4b447a0beb3d/python/mujoco/sysid/README.md",
+          "sha256": "75761ec9d81bed6f6196d373a1700755b9288bfc089ceacb3a5e5f901928dc24"
+        }
+      ]
+    },
+    {
+      "project": "ASAP",
+      "category": "Locomotion and whole-body transfer",
+      "repository": "https://github.com/LeCAR-Lab/ASAP",
+      "sourceRevision": "df5320cc47dd8cad97961bdfabfe402dd62ad999",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/LeCAR-Lab/ASAP/blob/df5320cc47dd8cad97961bdfabfe402dd62ad999/README.md",
+          "sha256": "4816601e34448944952890ed6743eb31fc4ba9b76708557f4f8b6aebcc5d7b58"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/LeCAR-Lab/ASAP/blob/df5320cc47dd8cad97961bdfabfe402dd62ad999/LICENSE",
+          "sha256": "827e9ada34219d983ff857374dd368c9cd46d22ecceead42036bc2be14c3eae1"
+        }
+      ]
+    },
+    {
+      "project": "legged_gym",
+      "category": "Locomotion and whole-body transfer",
+      "repository": "https://github.com/leggedrobotics/legged_gym",
+      "sourceRevision": "8fa29acc6fd1910c3d9659eef6310bdd301cde0a",
+      "defaultBranch": "master",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/leggedrobotics/legged_gym/blob/8fa29acc6fd1910c3d9659eef6310bdd301cde0a/README.md",
+          "sha256": "8e2ce1b2d042cfc92f45353995498debcdc33abe24db6a539e080a5ef4024c54"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/leggedrobotics/legged_gym/blob/8fa29acc6fd1910c3d9659eef6310bdd301cde0a/LICENSE",
+          "sha256": "d5b70bfeae0eb84295cff9dd7daf71e28a809eae4a1953762d491cb256dafeb6"
+        }
+      ]
+    },
+    {
+      "project": "Unitree RL Gym",
+      "category": "Locomotion and whole-body transfer",
+      "repository": "https://github.com/unitreerobotics/unitree_rl_gym",
+      "sourceRevision": "276801e46c5d433564f24658bac64f254b7d2d4b",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/unitreerobotics/unitree_rl_gym/blob/276801e46c5d433564f24658bac64f254b7d2d4b/README.md",
+          "sha256": "d642756824923164c5667c7f98432effcb3856ceae07e70c4f6ccb92bff1f1e2"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/unitreerobotics/unitree_rl_gym/blob/276801e46c5d433564f24658bac64f254b7d2d4b/LICENSE",
+          "sha256": "aef6394ba1597725a68308167324e675f562e6606027404deb1b9da254c2b9c1"
+        }
+      ]
+    },
+    {
+      "project": "LEAP Hand Isaac Lab",
+      "category": "Manipulation variation and transfer",
+      "repository": "https://github.com/leap-hand/LEAP_Hand_Isaac_Lab",
+      "sourceRevision": "c576e6a83183ba504aef8f57015f2899b799db1a",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/leap-hand/LEAP_Hand_Isaac_Lab/blob/c576e6a83183ba504aef8f57015f2899b799db1a/README.md",
+          "sha256": "08c78c232b8e3f71e9e57dc6a765f8686c02c1ba28d483a2c947e6732295c1ca"
+        }
+      ]
+    },
+    {
+      "project": "robosuite",
+      "category": "Manipulation variation and transfer",
+      "repository": "https://github.com/ARISE-Initiative/robosuite",
+      "sourceRevision": "5ce6643f3092639d08f7b0f90ed1c6a84f50552c",
+      "defaultBranch": "master",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/ARISE-Initiative/robosuite/blob/5ce6643f3092639d08f7b0f90ed1c6a84f50552c/README.md",
+          "sha256": "598d8346889d54454a89c164bdb2551aef416f806af3327e0e81e1168d00b767"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/ARISE-Initiative/robosuite/blob/5ce6643f3092639d08f7b0f90ed1c6a84f50552c/LICENSE",
+          "sha256": "177978cbece0a4c454c2aaec5b3f145b39270814874c43109da9e829c39d9cba"
+        }
+      ]
+    },
+    {
+      "project": "HIL-SERL",
+      "category": "Real-robot adaptation",
+      "repository": "https://github.com/rail-berkeley/hil-serl",
+      "sourceRevision": "c32939bccb65f3b8c43a9f9add3d322d4ab0264a",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/rail-berkeley/hil-serl/blob/c32939bccb65f3b8c43a9f9add3d322d4ab0264a/README.md",
+          "sha256": "fcca97ac82f2cf1dde87b10852ac3f7a4c4fabab509fce8792f8848054434baf"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/rail-berkeley/hil-serl/blob/c32939bccb65f3b8c43a9f9add3d322d4ab0264a/LICENSE",
+          "sha256": "08e7e16c3fdeaee5194fed2e7800a5ced787bcb3a1375b6df67cdf51e9f4e02a"
+        }
+      ]
+    },
+    {
+      "project": "RSL-RL",
+      "category": "Evaluation and supporting learning tools",
+      "repository": "https://github.com/leggedrobotics/rsl_rl",
+      "sourceRevision": "026172b0812488f79a937e567e883195624e36ff",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/leggedrobotics/rsl_rl/blob/026172b0812488f79a937e567e883195624e36ff/README.md",
+          "sha256": "a10ada1f8da764f49de553e2515c9cb18be65f8f5e4dd846628a99e49fa742a7"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/leggedrobotics/rsl_rl/blob/026172b0812488f79a937e567e883195624e36ff/LICENSE",
+          "sha256": "3f58bb6b9272e416b8ccbe65889463f75a2fdf66e0e5722513f8622fb23dc778"
+        }
+      ]
+    },
+    {
+      "project": "SimplerEnv",
+      "category": "Evaluation and supporting learning tools",
+      "repository": "https://github.com/simpler-env/SimplerEnv",
+      "sourceRevision": "eddb5690749a1e34267807c0f7b5eede323918d7",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/simpler-env/SimplerEnv/blob/eddb5690749a1e34267807c0f7b5eede323918d7/README.md",
+          "sha256": "81aaa39d59e41c6b60d6ccdf09c17b1f0ca284ce7cb780b62b908afac6c0dc28"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/simpler-env/SimplerEnv/blob/eddb5690749a1e34267807c0f7b5eede323918d7/LICENSE",
+          "sha256": "c28645822e5cdadf816144773ee153332449ae04aa6f0b6a6393e5611092f878"
+        }
+      ]
+    }
+  ]
+}
