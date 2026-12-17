@@ -202,6 +202,246 @@
           "sha256": "c28645822e5cdadf816144773ee153332449ae04aa6f0b6a6393e5611092f878"
         }
       ]
+    },
+    {
+      "project": "PACE",
+      "category": "System identification and paired workflows",
+      "repository": "https://github.com/leggedrobotics/pace-sim2real",
+      "sourceRevision": "7ad0f45db5ed01103543ddc25a812fef61a998ab",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/leggedrobotics/pace-sim2real/blob/7ad0f45db5ed01103543ddc25a812fef61a998ab/README.md",
+          "sha256": "7556a7c49a9e7edc1ce4bec52a4b3854a47c0c132fed5996e5a71d011d762877"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/leggedrobotics/pace-sim2real/blob/7ad0f45db5ed01103543ddc25a812fef61a998ab/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "SPI-Active",
+      "category": "System identification and paired workflows",
+      "repository": "https://github.com/LeCAR-Lab/SPI-Active",
+      "sourceRevision": "edc07d0b957bce9a430aa5a48b71a266a0a9f635",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/LeCAR-Lab/SPI-Active/blob/edc07d0b957bce9a430aa5a48b71a266a0a9f635/README.md",
+          "sha256": "45f544916503f42b96025f3a23e7d17172f62cc427b932f267392bdbcb85375e"
+        },
+        {
+          "path": "active_sysid.md",
+          "url": "https://github.com/LeCAR-Lab/SPI-Active/blob/edc07d0b957bce9a430aa5a48b71a266a0a9f635/active_sysid.md",
+          "sha256": "73b4f3b98a76ba7a03cdb574d0d6d83237ac15e43c780f830b30e3f726446166"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "IDTD",
+      "category": "System identification and paired workflows",
+      "repository": "https://github.com/jsw7460/IDTD",
+      "sourceRevision": "b47eed10adb4ea3d1987fc4211a9251f5de18ea6",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/jsw7460/IDTD/blob/b47eed10adb4ea3d1987fc4211a9251f5de18ea6/README.md",
+          "sha256": "847337d0820e896bf510cdd64c98e5953e4b8a0acf08d02f3cf5798e2294ca28"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/jsw7460/IDTD/blob/b47eed10adb4ea3d1987fc4211a9251f5de18ea6/LICENSE",
+          "sha256": "9f1dc51e1429348070e5e9a511aafaa5d8978f66688d920762166232c666ee26"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "Residual physics for soft robots",
+      "category": "System identification and paired workflows",
+      "repository": "https://github.com/srl-ethz/residual_physics_sim2real",
+      "sourceRevision": "21b28c5a87f82a61aa297725b98cfe547907e7cf",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/srl-ethz/residual_physics_sim2real/blob/21b28c5a87f82a61aa297725b98cfe547907e7cf/README.md",
+          "sha256": "69de13474f9af3c12c9a41ef86a7590f7ee78e25ec06cefca8724f5c4694322b"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/srl-ethz/residual_physics_sim2real/blob/21b28c5a87f82a61aa297725b98cfe547907e7cf/LICENSE",
+          "sha256": "15773a8a1e49a93c30218766aa4063c0b84b296353c3be1326519a8853f81a8e"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "BeyondMimic training",
+      "category": "Locomotion and whole-body transfer",
+      "repository": "https://github.com/HybridRobotics/whole_body_tracking",
+      "sourceRevision": "9db915838b17785c6fec90c91fe80b95b147e1bd",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/HybridRobotics/whole_body_tracking/blob/9db915838b17785c6fec90c91fe80b95b147e1bd/README.md",
+          "sha256": "db98dbb0eec32d68fa747fb12bb28a7c6f2f4df239ee18107c33a3142f8040fd"
+        },
+        {
+          "path": "LICENCE",
+          "url": "https://github.com/HybridRobotics/whole_body_tracking/blob/9db915838b17785c6fec90c91fe80b95b147e1bd/LICENCE",
+          "sha256": "b0cc61522063924d9f562c494f78a7e653e018ca39e1c940fd328bacc0c5dedc"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "BeyondMimic motion tracking controller",
+      "category": "Policy export and hardware handoff",
+      "repository": "https://github.com/HybridRobotics/motion_tracking_controller",
+      "sourceRevision": "742924f1e119dc98995dfe2daf99ae84d020f512",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/HybridRobotics/motion_tracking_controller/blob/742924f1e119dc98995dfe2daf99ae84d020f512/README.md",
+          "sha256": "a4bd5faf1652abf3de16f428dd24ad5de05fdcdf703e9f25a46759e04909175f"
+        },
+        {
+          "path": "LICENCE",
+          "url": "https://github.com/HybridRobotics/motion_tracking_controller/blob/742924f1e119dc98995dfe2daf99ae84d020f512/LICENCE",
+          "sha256": "e77307080e79d146cd55e50396a1cd80ead0eabc2d474d880ec5e3fb30a4f2e2"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "Walk These Ways",
+      "category": "Locomotion and whole-body transfer",
+      "repository": "https://github.com/Improbable-AI/walk-these-ways",
+      "sourceRevision": "0e7236bdc81ce855cbe3d70345a7899452bdeb1c",
+      "defaultBranch": "master",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/Improbable-AI/walk-these-ways/blob/0e7236bdc81ce855cbe3d70345a7899452bdeb1c/README.md",
+          "sha256": "d65c228ec45945721efc1a17b52d7bc1a18f5383078b52544477041659eb75d3"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/Improbable-AI/walk-these-ways/blob/0e7236bdc81ce855cbe3d70345a7899452bdeb1c/LICENSE",
+          "sha256": "7dc66e1919dbcc2b49af464ceac3518b230e0e253d57988d418e23f01ef675b9"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "Rapid locomotion RL",
+      "category": "Locomotion and whole-body transfer",
+      "repository": "https://github.com/Improbable-AI/rapid-locomotion-rl",
+      "sourceRevision": "f5143ef940e934849c00284e34caf164d6ce7b6e",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/Improbable-AI/rapid-locomotion-rl/blob/f5143ef940e934849c00284e34caf164d6ce7b6e/README.md",
+          "sha256": "f0c77b452e5a45fd361ccf48212db0c377dc1eaf21ef624e964f0a1128ce6053"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/Improbable-AI/rapid-locomotion-rl/blob/f5143ef940e934849c00284e34caf164d6ce7b6e/LICENSE",
+          "sha256": "7dc66e1919dbcc2b49af464ceac3518b230e0e253d57988d418e23f01ef675b9"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "Extreme Parkour",
+      "category": "Resources with noncommercial terms",
+      "repository": "https://github.com/chengxuxin/extreme-parkour",
+      "sourceRevision": "d2ffe27ba59a3229fad22a9fc94c38010bb1f519",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/chengxuxin/extreme-parkour/blob/d2ffe27ba59a3229fad22a9fc94c38010bb1f519/README.md",
+          "sha256": "34c1fcd4175e72ac54b6b439ebddf3e3f617946181a2c436ec84a0921cfee61b"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/chengxuxin/extreme-parkour/blob/d2ffe27ba59a3229fad22a9fc94c38010bb1f519/LICENSE",
+          "sha256": "a8c489f101d94e2340ff0f957ece7257a92bd41d42c7def307d47d3a2e5629c4"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "HumanoidVerse",
+      "category": "Training components and incomplete transfer routes",
+      "repository": "https://github.com/LeCAR-Lab/humanoidverse",
+      "sourceRevision": "101492b3cdd85afdf2b996acc4fe76327aa272b5",
+      "defaultBranch": "master",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/LeCAR-Lab/humanoidverse/blob/101492b3cdd85afdf2b996acc4fe76327aa272b5/README.md",
+          "sha256": "d462dbd62ce3cb10ee3f4bdbc60d1d4269d6253ba918b763140143481a99c03e"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/LeCAR-Lab/humanoidverse/blob/101492b3cdd85afdf2b996acc4fe76327aa272b5/LICENSE",
+          "sha256": "9724e15c2e3f9eddc82514ee42bfbabb0835a3f36264db8fc5387e168fd14d8a"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "DLS basic locomotion Isaac Lab",
+      "category": "Locomotion and whole-body transfer",
+      "repository": "https://github.com/iit-DLSLab/basic-locomotion-isaaclab",
+      "sourceRevision": "1f0e2245f33d0247494fb8b7e7c017bc4db9d7df",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/iit-DLSLab/basic-locomotion-isaaclab/blob/1f0e2245f33d0247494fb8b7e7c017bc4db9d7df/README.md",
+          "sha256": "900ccf1ab78affbc2860cab45c184f6066cc0ad049403556c83072dcf5376731"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/iit-DLSLab/basic-locomotion-isaaclab/blob/1f0e2245f33d0247494fb8b7e7c017bc4db9d7df/LICENSE",
+          "sha256": "036f13c31abacb402f81ad8af971b6014b382c9fb742b9f1c68b74bddf344577"
+        },
+        {
+          "path": "README_deploy.md",
+          "url": "https://github.com/iit-DLSLab/basic-locomotion-isaaclab/blob/1f0e2245f33d0247494fb8b7e7c017bc4db9d7df/README_deploy.md",
+          "sha256": "aa457e176f35f4d8bb9b6f61f849a4612bbf6de3039c3fea0a786cbdf1503eff"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "OmniH2O / human2humanoid",
+      "category": "Resources with noncommercial terms",
+      "repository": "https://github.com/LeCAR-Lab/human2humanoid",
+      "sourceRevision": "750f1fa052641f0fde43669d50cb4e407dabe6c8",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/LeCAR-Lab/human2humanoid/blob/750f1fa052641f0fde43669d50cb4e407dabe6c8/README.md",
+          "sha256": "cc37ce0427ee700fd3670ca2efbd7594cbc232b6a22e6b5576cef3e7f6450db1"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
     }
   ]
 }
