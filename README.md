@@ -54,6 +54,8 @@ Entries identify the actual bridge between simulation and a physical robot. Trai
 | [LEAP Hand Isaac Lab](https://github.com/leap-hand/LEAP_Hand_Isaac_Lab) | In-hand reorientation training paired with LEAP Hand deployment scripts. | A particular hand revision, cube and one-axis task are documented; README declares MIT but no root license was confirmed. [Upstream terms](https://github.com/leap-hand/LEAP_Hand_Isaac_Lab); root license not confirmed. |
 | [robosuite](https://github.com/ARISE-Initiative/robosuite) | Manipulation environments with controller configurations and domain-randomization wrappers. | Simulation tooling; changing visuals or dynamics does not itself establish real-robot transfer. Assets retain their own terms. [MIT code](https://github.com/ARISE-Initiative/robosuite/blob/5ce6643f3092639d08f7b0f90ed1c6a84f50552c/LICENSE). |
 
+The [Datum-4B transfer study](https://github.com/RoboGoGoGo/RoboVLA/blob/fbbf06c8399010d8e7a7b2bde5a1f1545e1b2211/reviews/2026-12-22.md) illustrates what zero-shot transfer can involve. The team calibrated the wrist camera and translated commands from a simulated Franka to a different physical arm. Without further training, each checkpoint placed the requested object in a basket in [15 of 20 trials](https://arxiv.org/abs/2612.35146v1).
+
 ## Real-robot adaptation
 
 | Project · official source | What it provides | Available artifacts and conditions |
