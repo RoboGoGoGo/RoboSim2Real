@@ -4,7 +4,7 @@
 
 A curated guide to robot simulation-to-reality transfer, system identification, domain randomization, adaptation and transfer evaluation.
 
-**22 curated projects and resources.** Source review: **2026-12-17**. Read the [project reviews and findings](reviews/2026-12-17.md), with [exact source revisions](reviews/sources.json). See the [research expansion](reviews/2026-12-17-round-2.md) for additional project reviews.
+**23 curated projects and resources.** AXIS study checked **2026-12-24**. Original source review **2026-12-17**. Read the [project reviews and findings](reviews/2026-12-17.md), with [exact source revisions](reviews/sources.json). See the [research expansion](reviews/2026-12-17-round-2.md) for additional project reviews.
 
 Entries identify the actual bridge between simulation and a physical robot. Training in a simulator, agreement between two simulators, and success on hardware are different evidence. Real-to-sim fitting and real-robot adaptation are included as supporting routes; generic simulators are indexed in RoboSim.
 
@@ -51,6 +51,7 @@ Entries identify the actual bridge between simulation and a physical robot. Trai
 
 | Project · official source | What it provides | Available artifacts and conditions |
 |---|---|---|
+| [AXIS Robotics · demonstration selection](https://axisrobotics.ai/) | A physical Franka Research 3 study compares training on ten real demonstrations per task with adding selected, random or all simulated demonstrations. | [Company study](https://axisrobotics.ai/blogs/blog/the-value-of-simulation-data-for-real-world-robot-learning-an-empirical-study), three tasks and 40 trials per standard condition per task. The Peg advantage under changed lighting was inconclusive. No reuse terms for the experimental runs were identified. |
 | [LEAP Hand Isaac Lab](https://github.com/leap-hand/LEAP_Hand_Isaac_Lab) | In-hand reorientation training paired with LEAP Hand deployment scripts. | A particular hand revision, cube and one-axis task are documented; README declares MIT but no root license was confirmed. [Upstream terms](https://github.com/leap-hand/LEAP_Hand_Isaac_Lab); root license not confirmed. |
 | [robosuite](https://github.com/ARISE-Initiative/robosuite) | Manipulation environments with controller configurations and domain-randomization wrappers. | Simulation tooling; changing visuals or dynamics does not itself establish real-robot transfer. Assets retain their own terms. [MIT code](https://github.com/ARISE-Initiative/robosuite/blob/5ce6643f3092639d08f7b0f90ed1c6a84f50552c/LICENSE). |
 
