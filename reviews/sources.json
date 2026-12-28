@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-12-17",
+  "reviewedAt": "2026-12-28",
   "method": "Official source and selected artifact-card inspection; no independent execution",
   "projects": [
     {
@@ -442,6 +442,31 @@
         }
       ],
       "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "repository": "https://github.com/Logos-Robotics/OpenR2S",
+      "sourceRevision": "5318e20e2e81e40d23703f4fc85fcc6a6a2c987a",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README_EN.md",
+          "url": "https://github.com/Logos-Robotics/OpenR2S/blob/5318e20e2e81e40d23703f4fc85fcc6a6a2c987a/README_EN.md",
+          "sha256": "383457b25287710ef45b8090b94eea90912078d1e4ea3338459f6ba265869352"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/Logos-Robotics/OpenR2S/blob/5318e20e2e81e40d23703f4fc85fcc6a6a2c987a/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "docs/reproduction.md",
+          "url": "https://github.com/Logos-Robotics/OpenR2S/blob/5318e20e2e81e40d23703f4fc85fcc6a6a2c987a/docs/reproduction.md",
+          "sha256": "fae19a001bb8d24747412be68a540adc2b25e9edddfd23ff098fd1cec3c0d875"
+        }
+      ],
+      "project": "OpenR2S",
+      "category": "System identification and paired workflows",
+      "reviewPath": "reviews/2026-12-28.md"
     }
   ]
 }
